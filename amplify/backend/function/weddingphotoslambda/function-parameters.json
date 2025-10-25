@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "storage": {
+      "weddingphotoss3bucket": [
+        "create"
+      ]
+    }
+  },
+  "lambdaLayers": [],
+  "environmentVariableList": [
+    {
+      "cloudFormationParameterName": "bucketName",
+      "environmentVariableName": "BUCKET_NAME"
+    }
+  ]
+}

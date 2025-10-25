@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "paths": {
+    "/get-signed-url": {
+      "name": "/get-signed-url",
+      "lambdaFunction": "weddingphotoslambda",
+      "permissions": {
+        "setting": "open"
+      }
+    }
+  }
+}

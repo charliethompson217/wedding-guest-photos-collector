@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.css-1rhufvb {
+  line-height: 1;
+  margin: 16px auto;
+  font-family: "Herr Von Muellerhoff", cursive;
+  color: #946f3f;
+  font-size: 60px;
+  font-weight: normal;
+  padding-top: 70px;
+  padding-bottom: 20px;
+  text-align: center;
+}
+
+html{
+  background-color: #FAF9F6;
+}
